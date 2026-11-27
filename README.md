@@ -39,3 +39,11 @@ My name is Mustapha and I'm a full-stack web developer from Algeria 🇩🇿
   <img width="12" />
 
 </div>
+
+<h2 align="left">Connect with me</h2>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/tahraoui-mustapha-b50747367/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" />
+  </a>
+</p>
